@@ -1,0 +1,19 @@
+gradle-dist/
+.gradle/
+build/
+**/build/
+*.zip
+
+# Android
+*.iml
+.idea/
+local.properties
+captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.ap_
+
+# OS
+.DS_Store
+Thumbs.db
