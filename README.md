@@ -1,4 +1,13 @@
-# XAENITHRA // ENCODED_V3
+# ⬛ SECURE RELAY
+
+> Zero-Knowledge Secure Communication Grid
+
+```
+> TARGET_SYSTEM: SECURE_RELAY
+> ENCRYPTION: XCHACHA20-POLY1305
+> OPERATIONAL_STATUS: LIVE
+```
+
 
 ```bash
 > TARGET_SYSTEM: SECURE_RELAY
@@ -79,3 +88,8 @@ cd android
 > THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND. USE AT YOUR OWN RISK. COMPROMISE OF THE APK BINARY EQUALS COMPROMISE OF THE NETWORK.
 
 *// END_OF_FILE*
+
+---
+*Note: This is a legacy repository from my previous profile. I changed my GitHub account, so it has been pushed here lately.*
+
+**Contact:** [artix@outlook.in](mailto:artix@outlook.in) | `// EOF`
